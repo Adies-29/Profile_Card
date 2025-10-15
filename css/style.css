@@ -1,0 +1,143 @@
+    *,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(160deg, #e0f2ff, #fdfcff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.profile {
+    background: #C4E1E6;
+    backdrop-filter: blur(6px);
+    width: 320px;
+    padding: 22px;
+    border-radius: 20px;
+    border: 2px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.profile:hover {
+    transform: translateY(-5px);
+}
+
+header {
+    margin-bottom: 18px;
+}
+
+figure {
+    margin: 0;
+    padding: 0;
+}
+
+figure img {
+    width: 103px;
+    height: 105px;
+    border-radius: 50%;
+    border: 3px solid #EBFFD8 ;
+    padding: 4px; /* padding jelas menunjukkan Box Model */
+    background: linear-gradient(135deg, #e0e7ff, #ede9fe);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+figcaption {
+    margin-top: 8px;
+    font-weight: 600;
+    color: #111827;
+    font-size: 1.1rem;
+}
+
+/* tagline (section) */
+.tagline p {
+    margin: 8px 0 0 0;
+    padding: 6px 10px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    color: #475569;
+    font-size: 0.88rem;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #1e293b;
+    background: linear-gradient(90deg, #ffffff, #f8fafc);
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+}
+
+.menu a:hover {
+    background: #EBFFD8;
+    transform: scale(1.03);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    margin-top: 18px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    padding-top: 10px;
+}
+
+footer p {
+    margin: 0 0 8px 0;
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+footer nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+footer nav a {
+    text-decoration: none;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 0.8rem;
+    color: #334155;
+    transition: background 0.2s ease;
+}
+
+footer nav a:hover {
+    background: #e1f8ce;
+  
+}
+
+@media (max-width: 380px) {
+  .profile {
+    width: 90%;
+    padding: 16px;
+  }
+
+  figure img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .menu a {
+    font-size: 0.9rem;
+  }
+}
